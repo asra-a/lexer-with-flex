@@ -32,10 +32,15 @@ RETURN        return
 {IDENTIFIER}  { printf("Identified IDENTIFIER\n"); token_count++; }
 {OPERATOR}    { printf("Identified OPERATOR\n"); token_count++; }
 {SYMBOLS}     { printf("Identified SYMBOLS\n"); token_count++; }
+[ \t\n]+      { }
 .             { printf("Unknown character\n"); }
 
 %%
 
+int yywrap()
+{
+    return 1;
+}
 int main(int argc, char **argv) {
     yylex();
     printf("Total tokens Identified: %d\n", token_count);
