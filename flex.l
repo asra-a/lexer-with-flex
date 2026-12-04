@@ -10,7 +10,7 @@ LETTER        [A-Za-z]
 INTEGER       {DIGIT}+
 FLOAT         {DIGIT}+\.{DIGIT}+
 IDENTIFIER    {LETTER}({LETTER}|{DIGIT}|_)*
-OPERATOR      [+\-*/%]
+OPERATOR      (==|!=|<=|>=|\+=|-=|\*=|/=|%=|&&|\|\||\+\+|--|[+\-*/%=<>!])
 SYMBOLS       [;,{}():]
 IF            if
 FOR           for
